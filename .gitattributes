@@ -1,0 +1,6 @@
+# Third-party single-header libraries: keep them out of GitHub's language stats
+Stardust/raygui.h linguist-vendored
+Stardust/rlights.h linguist-vendored
+
+# Project headers are C++, not C
+*.h linguist-language=C++
