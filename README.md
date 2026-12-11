@@ -2,7 +2,7 @@
 
 A real-time 3D N-body gravity simulator written in C++ on Raylib. Ten bodies (the Sun, the eight planets, and the Moon), each pulling on every other one every frame. Nothing is on rails: the orbits you see fall out of Newton's law and the starting conditions, and you can break them by clicking a planet and dragging its mass slider.
 
-I built this as a from-scratch physics and rendering project. Raylib handles the window, input, and model loading; the simulation, collision rules, camera, and the HDR skybox loader are mine.
+I built this as a physics and rendering project. Raylib handles the window, input, and model loading; the simulation, collision rules, camera, and the HDR skybox loader were written for this project.
 
 ## Which branch do you want?
 
