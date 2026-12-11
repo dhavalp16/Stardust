@@ -1,8 +1,14 @@
 # Stardust
 
+<p align="center">
+  <a href="docs/stardust-demo.mp4"><img src="docs/stardust-demo.gif" alt="Stardust running on Windows: the N-body solar system over the HDR backdrop, with the Sun selected and planets merging" width="720"></a>
+  <br>
+  <sub>Preview at 4x speed. <a href="docs/stardust-demo.mp4">Full demo video (2:50, 1080p MP4)</a></sub>
+</p>
+
 A real-time 3D N-body gravity simulator written in C++ on Raylib. Ten bodies (the Sun, the eight planets, and the Moon), each pulling on every other one every frame. Nothing is on rails: the orbits you see fall out of Newton's law and the starting conditions, and you can break them by clicking a planet and dragging its mass slider.
 
-I built this as a from-scratch physics and rendering project. Raylib handles the window, input, and model loading; the simulation, collision rules, camera, and the HDR skybox loader are mine.
+I built this as a physics and rendering project. Raylib handles the window, input, and model loading; the simulation, collision rules, camera, and the HDR skybox loader were written for this project.
 
 ## Which branch do you want?
 
